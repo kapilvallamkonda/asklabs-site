@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASK Labs Inc | Mobile apps for local businesses</title>
+<meta name="description" content="ASK Labs Inc designs and develops iOS apps for local businesses and the people they serve.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c3b2e'/%3E%3Cpath d='M9 23l7-15 7 15' fill='none' stroke='%23c9f26b' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{--deep:#0c3b2e;--deeper:#082a21;--lime:#c9f26b;--coral:#ff8a65;--ink:#14231d;--soft:#53635b;--bg:#fff;--tint:#eef4ef;--line:#d9e3dc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.w{max-width:1120px;margin:auto;padding:0 24px}
+a{color:var(--deep)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:4px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(38px,5vw,58px);line-height:1.05;letter-spacing:-.03em;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+h3{font-size:20px;line-height:1.3}
+section{padding:88px 0}
+.lead{font-size:19px;color:var(--soft);max-width:58ch;margin-top:16px}
+/* hero */
+.top{background:var(--deep);color:#fff;overflow:hidden}
+.bar{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px}
+.logo{display:flex;gap:10px;align-items:center;color:#fff;font-weight:700;font-size:19px;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px}nav a{color:#dbe8e1;text-decoration:none}nav a:hover{color:var(--lime)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center;min-height:610px}
+.hero p{color:#c4d6cc;font-size:20px;max-width:42ch;margin:22px 0 30px}
+.btn{display:inline-block;background:var(--lime);color:var(--deeper);padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:700}
+.btn:hover{background:#d9fa8b}
+.stage{position:relative;height:610px}
+.stage:before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:#14503e;left:50%;top:70px;transform:translateX(-50%)}
+/* phones */
+.phone{width:236px;height:480px;border-radius:40px;background:#050f0c;padding:9px;box-shadow:0 26px 50px #0005;flex:none}
+.scr{height:100%;border-radius:32px;background:#fff;color:var(--ink);overflow:hidden;position:relative;padding:44px 16px 16px;font-size:12px;line-height:1.35}
+.scr:before{content:"";position:absolute;top:10px;left:50%;width:68px;height:19px;margin-left:-34px;border-radius:12px;background:#050f0c}
+.scr b{display:block}.scr .big{font-size:19px;line-height:1.2;letter-spacing:-.01em;margin-bottom:12px}
+.stage .phone{position:absolute}
+.p1{left:50%;margin-left:-178px;top:92px;transform:rotate(-7deg);animation:f 7s ease-in-out infinite}
+.p2{left:50%;margin-left:-22px;top:40px;transform:rotate(6deg);animation:f 7s ease-in-out -3.5s infinite}
+@keyframes f{50%{translate:0 -10px}}
+@media(prefers-reduced-motion:reduce){.phone{animation:none!important}html{scroll-behavior:auto}}
+.row{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid #e8eeea}
+.row span{color:#5d6d65}.row div:not(.ic){flex:1}
+.ic{width:36px;height:36px;border-radius:11px;flex:none;display:grid;place-items:center}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-bottom:10px;text-align:center}
+.days i{font-style:normal;padding:7px 0;border-radius:11px;background:var(--tint)}.days .on{background:var(--deep);color:#fff}
+.cta{background:var(--deep);color:#fff;text-align:center;border-radius:14px;padding:12px;font-weight:700;position:absolute;left:16px;right:16px;bottom:22px}
+.lime{background:var(--lime);color:var(--deeper)}
+.card{border-radius:18px;padding:14px;margin-bottom:10px}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+.svc svg{width:64px;height:64px;margin-bottom:16px}.svc p{color:var(--soft);margin-top:8px}
+/* feature */
+.tint{background:var(--tint)}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.art{background:var(--coral);border-radius:32px;height:470px;overflow:hidden;display:flex;justify-content:center;padding-top:52px}
+.feat ul{list-style:none;padding:0;margin:26px 0 0}.feat li{padding:14px 0;border-top:1px solid #cfdcd3}
+.ring{display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:center;border:1px solid var(--line);border-radius:28px;padding:36px}
+.ring svg{width:120px;height:120px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+address{font-style:normal;margin-top:16px;font-size:18px}
+footer{background:var(--deeper);color:#b9ccc1;padding:32px 0;font-size:15px}
+@media(max-width:860px){section{padding:64px 0}.hero,.feat,.two,.svc{grid-template-columns:1fr}.hero{padding-top:36px;gap:0}.stage{height:560px}.stage:before{width:350px;height:350px}.p1{margin-left:-168px}.p2{margin-left:-62px}}
+@media(max-width:560px){.ring{grid-template-columns:1fr;padding:26px}.stage .phone{zoom:.88}}
+</style>
+</head>
+<body>
+<div class="top" id="top">
+<header class="w bar"><a class="logo" href="#top"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#c9f26b"/><path d="M9 23l7-15 7 15" fill="none" stroke="#0c3b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>ASK Labs Inc</a>
+<nav><a href="#apps">Mobile apps</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#privacy">Privacy</a></nav></header>
+<div class="w hero">
+<div><h1>Mobile apps for the businesses around the corner</h1>
+<p>ASK Labs Inc designs and develops iOS apps that connect local businesses with the people they serve.</p>
+<a class="btn" href="#apps">See how we build apps</a></div>
+<div class="stage" role="img" aria-label="Illustration of two phones showing concept app screens for booking a visit and placing an order">
+<div class="phone p1" aria-hidden="true"><div class="scr"><b class="big">Book a visit</b>
+<div class="days"><i>M<br>12</i><i>T<br>13</i><i class="on">W<br>14</i><i>T<br>15</i><i>F<br>16</i></div>
+<div class="row"><div><b>9:00 AM</b><span>45 minutes</span></div></div><div class="row"><div><b>11:30 AM</b><span>45 minutes</span></div></div><div class="row"><div><b>2:15 PM</b><span>30 minutes</span></div></div><div class="cta">Book</div></div></div>
+<div class="phone p2" aria-hidden="true"><div class="scr"><b class="big">Your order</b>
+<div class="card lime"><b style="font-size:15px">Ready in 15 min</b>Pick up at the counter
+<svg viewBox="0 0 170 14" style="display:block;margin-top:12px"><rect y="4" width="170" height="6" rx="3" fill="#0c3b2e33"/><rect y="4" width="104" height="6" rx="3" fill="#0c3b2e"/><circle cx="104" cy="7" r="7" fill="#0c3b2e"/></svg></div>
+<div class="row"><div class="ic" style="background:#ffe1d6"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#a63e1c" stroke-width="2" stroke-linecap="round"><path d="M3 7h11v5a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4zM14 8h1a2 2 0 0 1 0 5h-1M7 2v2M10 2v2"/></svg></div><div><b>Coffee</b><span>Large</span></div>2</div>
+<div class="row"><div class="ic" style="background:#e4f3c4"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#3c5c0c" stroke-width="2" stroke-linejoin="round"><path d="M3 10a7 6 0 0 1 14 0zM3 13h14v1a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z"/></svg></div><div><b>Sandwich</b><span>Toasted</span></div>1</div>
+<div class="cta">I'm on my way</div></div></div>
+</div></div></div>
+<main>
+<section id="apps"><div class="w">
+<h2>Apps people enjoy opening</h2>
+<p class="lead">We take an app from first sketch to the App Store, and keep improving it after that.</p>
+<div class="svc">
+<div><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#c9f26b"/><path d="M18 46l3-11 19-19 8 8-19 19zM35 21l8 8" fill="none" stroke="#0c3b2e" stroke-width="3.5" stroke-linejoin="round"/></svg><h3>Designed for iPhone</h3><p>Clear screens, familiar gestures and text that stays readable at any size.</p></div>
+<div><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#ff8a65"/><path d="M35 13L19 36h12l-2 15 16-23H33z" fill="#0c3b2e"/></svg><h3>Built to be fast</h3><p>Native iOS development, with attention to quick launches, small downloads and stability.</p></div>
+<div><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#0c3b2e"/><path d="M32 14l15 6v11c0 10-6 16-15 20-9-4-15-10-15-20V20zM25 32l5 5 9-10" fill="none" stroke="#c9f26b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Respectful of privacy</h3><p>We aim to ask only for the information an app needs, and to explain why it needs it.</p></div>
+</div></div></section>
+<section class="tint"><div class="w feat">
+<div class="art" role="img" aria-label="Illustration of a phone showing a concept home screen for a local business app"><div class="phone" aria-hidden="true"><div class="scr"><b class="big">Good morning</b>
+<div class="card" style="background:#0c3b2e;color:#fff"><b style="font-size:15px">Open today</b>8 AM to 6 PM
+<svg viewBox="0 0 176 70" style="display:block;margin-top:10px"><path d="M14 30h148v40H14z" fill="#14503e"/><path d="M8 10h160l6 20H2z" fill="#c9f26b"/><path d="M36 10h26l-2 20H30zM90 10h26l4 20H90zM142 10h26l6 20h-28z" fill="#ff8a65"/><path d="M28 40h54v20H28z" fill="#dff0e6"/><path d="M108 40h30v30h-30z" fill="#dff0e6"/></svg></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><div class="card lime" style="height:86px"><b>Order</b></div><div class="card" style="height:86px;background:#ffe1d6"><b>Book</b></div></div>
+<div class="row"><div><b>Message the shop</b><span>Ask a question</span></div></div></div></div></div>
+<div><h2>A local business, in its customers' pockets</h2>
+<p class="lead">Our focus is the everyday things customers do with neighborhood businesses.</p>
+<ul><li>Browse, order and book without a phone call</li><li>Get updates at the right moment</li><li>Reach the business directly</li></ul></div>
+</div></section>
+<section><div class="w"><div class="ring">
+<svg viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="32" fill="#eef4ef"/><path d="M30 54v12M43 44v32M56 32v56M69 42v36M82 50v20M95 56v8" stroke="#0c3b2e" stroke-width="7" stroke-linecap="round"/></svg>
+<div><h3>Also from ASK Labs: Ringcart</h3><p style="margin-top:8px;color:var(--soft);max-width:62ch">An AI phone assistant that answers calls and takes pickup orders for businesses. <a href="https://ringcart.ai">Visit ringcart.ai</a></p></div>
+</div></div></section>
+<section id="about" class="tint"><div class="w two">
+<div><h2>About ASK Labs Inc</h2><p class="lead">We are a software company based in the United States. We design, build and run our own products, with a focus on mobile apps for small and independent businesses.</p></div>
+<div id="contact"><h2>Contact us</h2><address><a href="mailto:admin@asklabsinc.net">admin@asklabsinc.net</a></address></div>
+</div></section>
+<section id="privacy"><div class="w"><h2>Privacy</h2>
+<p class="lead">This website has no accounts or forms, and we do not add advertising or analytics trackers to it. Our hosting provider may keep standard server logs. If you email us, we use your message and address to reply to you.</p></div></section>
+</main>
+<footer><div class="w">© 2026 ASK Labs Inc. All rights reserved. App screens shown are concept illustrations.</div></footer>
+</body></html>
